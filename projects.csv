@@ -1,0 +1,13 @@
+project_id,demo_name,project_name,state,county,city,old_stage,old_capacity_mw,old_capacity_basis,old_expected_online_date,old_latest_update,baseline_date
+DC-000106,Hut 8 — Beacon Point,Beacon Point AI Data Center Campus,,,,Operational,1000.0,announced_total,,Second 352 MW IT lease fully commercializes 1 GW campus,2026-08-12
+DC-000062,Oracle — Project Jupiter,Oracle Project Jupiter Data Center (New Mexico),New Mexico,,,Permitting,2500.0,announced_total,,Natural gas pipeline for 2.5 GW facility rejected by New Mexico regulators,2026-08-12
+DC-000104,OpenAI — Project Camellia,OpenAI Effingham County Data Center Campus,Georgia,Effingham County,,Announced,3200.0,announced_total,2028,Confirms $20 billion investment estimate,2026-08-12
+DC-000145,Edged — Prichard,Edged project,Alabama,,,Announced,8.0,,,Alabama city considering data center moratorium that could affect project,2026-08-12
+DC-000150,Fermi — Project Matador,Project Matador,,,,Announced,650.0,announced_total,,Fermi signed agreement with TensorWave for up to 650 MW capacity,2026-08-12
+DC-000162,Galaxy Digital — Helios,Galaxy Digital Helios Texas AI Data Center,Texas,,,Under construction,5700.0,announced_total,,Galaxy Digital advancing 5.7 GW Texas AI data center pipeline,2026-08-12
+DC-000133,Vantage — Lighthouse,"Vantage Data Center – Port Washington, Wisconsin",Wisconsin,,Port Washington,Unknown,,,,We Energies beginning work on three renewable projects to power the facility,2026-08-12
+DC-000132,PowerHouse — Circle T,PowerHouse Dallas-Fort Worth Data Center Campus,Texas,,Dallas-Fort Worth area,Announced,300.0,announced_total,,PowerHouse filing for 300MW data center campus near Dallas-Fort Worth,2026-08-12
+DC-000013,Meta — Hyperion,Meta Louisiana Data Center,Louisiana,Richland Parish,,Operational,5000.0,announced_total,,Public Service Commission can demand transparency for expansion,2026-08-12
+DC-000035,Microsoft — Catawba County,Microsoft Catawba County Data Center,North Carolina,Catawba,,Under construction,810.0,announced_total,,Project restarted after seven-month pause,2026-08-12
+DC-000091,Atmosphere — Dickerson,Atmosphere Data Centers Montgomery project,Maryland,Montgomery,Montgomery,Permitting,360.0,,,"Challenging six-month data center moratorium in Montgomery, Maryland",2026-08-12
+DC-000082,Google — Vernon / Wilbarger County,Google Vernon Data Center,Texas,,Vernon,Announced,,,,"Google filing for data center development in Vernon, Texas",2026-08-12

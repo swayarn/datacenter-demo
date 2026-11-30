@@ -1,0 +1,310 @@
+{
+  "schema_version": 2,
+  "baseline_date": "2026-08-12",
+  "evidence_start": "2026-09-01",
+  "checked_on": "2026-11-30",
+  "updates": [
+    {
+      "project_id": "DC-000106",
+      "provider": "Groundtrace",
+      "summary": "Stormwater permit filing recorded. Groundtrace lists the site as under construction, conflicting with the August operational label.",
+      "event_date": "2026-11-13",
+      "record_title": "Beacon Pointe Data Center",
+      "source_url": "https://groundtrace.io/projects/beacon-pointe-data-center-d23udjpoyonoi#:~:text=13%20Nov%202026%20Stormwater%20permit%20filed.",
+      "checked_on": "2026-11-30",
+      "record_sha256": "317d4c961844b3ec9d29d417607f08105fa24a2cb5c04512cc04935c86a30877",
+      "evidence_checks": [
+        "13 Nov 2026 Stormwater permit filed.",
+        "Stage Under construction"
+      ]
+    },
+    {
+      "project_id": "DC-000150",
+      "provider": "SAVRN",
+      "summary": "Agreements announced to advance 600 MW of power capacity, with $200 million prepaid and $15 million for early construction. This is a development commitment.",
+      "event_date": "2026-11-12",
+      "record_title": "Fermi Inc. + undisclosed investment-grade hyperscaler",
+      "source_url": "https://savrn.com/data-center-capital-atlas/company/fermi-inc#:~:text=advance%20600%20MW%20of%20power%20capacity%20at%20Project%20Matador",
+      "checked_on": "2026-11-30",
+      "record_sha256": "217b0a8a6b8e1434ae142fca5ce282d584cf868810a7fe7d74efb7c2f20e192e",
+      "evidence_checks": [
+        "advance 600 MW of power capacity at Project Matador",
+        "November 12, 2026",
+        "$200 million in a prepayment agreement",
+        "$15 million in an early construction"
+      ]
+    },
+    {
+      "project_id": "DC-000104",
+      "provider": "SAVRN",
+      "summary": "A further lawsuit concerning the land-sale process was filed. Allegations are unresolved; this record does not establish a construction halt.",
+      "event_date": "2026-11-09",
+      "record_title": "Project Camellia Effingham IDA open meetings and open records suit",
+      "source_url": "https://savrn.com/data-center-capital-atlas/georgia#:~:text=Project%20Camellia%20Effingham%20IDA%20open%20meetings%20and%20open%20records%20suit",
+      "checked_on": "2026-11-30",
+      "record_sha256": "93a6c9051e28af0dd24cc88c16a54e23f80132a05d3017eb7fa279acdba25360",
+      "evidence_checks": [
+        "A new lawsuit was filed on November 9, 2026",
+        "land sale process"
+      ]
+    },
+    {
+      "project_id": "DC-000035",
+      "provider": "Groundtrace",
+      "summary": "CLT40 moved from pre-construction to under construction in Groundtrace. This is one Microsoft site in Catawba County, separate from Lyle Creek.",
+      "event_date": "2026-10-30",
+      "record_title": "CLT40 Data Center",
+      "source_url": "https://groundtrace.io/projects/clt40-data-center-36csbyik44rvy#:~:text=30%20Oct%202026%20Moved%20from%20pre%20construction%20to%20under%20construction.",
+      "checked_on": "2026-11-30",
+      "record_sha256": "723a99bd31b1748a2553b826e4f065ec4b36d46d35b0937a84160860be2ae89b",
+      "evidence_checks": [
+        "30 Oct 2026 Moved from pre construction to under construction."
+      ]
+    },
+    {
+      "project_id": "DC-000062",
+      "provider": "SAVRN",
+      "summary": "Permit stays were lifted on September 17; a replacement hearing officer was appointed October 2. These procedural steps are not permit approval.",
+      "event_date": "2026-10-02",
+      "record_title": "Project Jupiter permitting stay (Oracle campus)",
+      "source_url": "https://savrn.com/data-center-capital-atlas/new-mexico#:~:text=Project%20Jupiter%20permitting%20stay%20%28Oracle%20campus%29",
+      "checked_on": "2026-11-30",
+      "record_sha256": "c07386afe81a9fa6fa425cbd80a6dea39e44e8a9fe2d98c386cfc470cc65b0ea",
+      "evidence_checks": [
+        "On Thursday 17 September 2026",
+        "lifted both stays",
+        "On Friday 2 October 2026",
+        "appointment of retired U.S. District Judge James O. Browning"
+      ]
+    },
+    {
+      "project_id": "DC-000133",
+      "provider": "SAVRN",
+      "summary": "Proposed Point Beach nuclear-power subscription of 125–250 MW for Lighthouse; subject to Wisconsin PSC approval.",
+      "event_date": "2026-10-02",
+      "record_title": "Oracle + We Energies (WEC Energy Group) + NextEra Energy (Point Beach owner)",
+      "source_url": "https://savrn.com/data-center-capital-atlas/wisconsin#:~:text=On%20Friday%202%20October%202026%20Oracle%20and%20We%20Energies%20announced",
+      "checked_on": "2026-11-30",
+      "record_sha256": "95f5ba30edbb6e6a5d050f3ede3f1582b43f46187f7572241b96fbef5601eb67",
+      "evidence_checks": [
+        "On Friday 2 October 2026",
+        "125 to 250 MW",
+        "requires approval by the Public Service Commission of Wisconsin"
+      ]
+    },
+    {
+      "project_id": "DC-000145",
+      "provider": "SAVRN",
+      "summary": "Planning Commission approved the site plan following the permit dispute. This does not establish a construction start.",
+      "event_date": "2026-09-29",
+      "record_title": "Edged Energy Prichard data center (Telegraph Road) building permit dispute",
+      "source_url": "https://savrn.com/data-center-capital-atlas/alabama#:~:text=Edged%20Energy%20Prichard%20data%20center%20%28Telegraph%20Road%29%20building%20permit%20dispute",
+      "checked_on": "2026-11-30",
+      "record_sha256": "ccc470c95bc4cadffc2db2686ac8b31f4c9f2748da9f5c26218a9d472934b29c",
+      "evidence_checks": [
+        "On Tuesday 29 September 2026 the Prichard Planning Commission approved the site plan"
+      ]
+    },
+    {
+      "project_id": "DC-000132",
+      "provider": "SAVRN",
+      "summary": "Court dissolved the temporary restraining order that had blocked a Westlake approval vote. The lawsuit was still continuing in this dated record.",
+      "event_date": "2026-09-25",
+      "record_title": "Circle T Data Center (Westlake)",
+      "source_url": "https://savrn.com/data-center-capital-atlas/texas#:~:text=Circle%20T%20Data%20Center%20%28Westlake%29",
+      "checked_on": "2026-11-30",
+      "record_sha256": "67c943eb27181227feae69cdf841755eecae89d83d06fa863a9ffc24af69abd1",
+      "evidence_checks": [
+        "On Friday 25 September 2026 Judge Kimberly Fitzpatrick dissolved the temporary restraining order",
+        "set a 23 October 2026 hearing"
+      ]
+    },
+    {
+      "project_id": "DC-000133",
+      "provider": "SAVRN",
+      "summary": "Revised transmission application filed. SAVRN reports the campus cannot be served until the transmission facilities are in service.",
+      "event_date": "2026-09-14",
+      "record_title": "American Transmission Co. power line project serving the Port Washington (Lighthouse) campus for Vantage, Oracle and OpenAI",
+      "source_url": "https://savrn.com/data-center-capital-atlas/wisconsin#:~:text=American%20Transmission%20Co.%20power%20line%20project%20serving%20the%20Port%20Washington%20%28Lighthouse%29%20campus%20for%20Vantage%2C%20Oracle%20and%20OpenAI",
+      "checked_on": "2026-11-30",
+      "record_sha256": "8b146918de96f3c9957937565bceaf7cc522c85eef31f1ca97f80df3d01d15fb",
+      "evidence_checks": [
+        "ATC refiled on 14 September 2026",
+        "campus will not be served until the transmission facilities are in service"
+      ]
+    }
+  ],
+  "power": [
+    {
+      "project_id": "DC-000150",
+      "provider": "SAVRN",
+      "summary": "600 MW power-development agreement; delivery is not established by the agreement.",
+      "event_date": "",
+      "record_title": "Fermi Inc. + undisclosed investment-grade hyperscaler",
+      "source_url": "https://savrn.com/data-center-capital-atlas/company/fermi-inc#:~:text=advance%20600%20MW%20of%20power%20capacity%20at%20Project%20Matador",
+      "checked_on": "2026-11-30",
+      "record_sha256": "217b0a8a6b8e1434ae142fca5ce282d584cf868810a7fe7d74efb7c2f20e192e",
+      "evidence_checks": [
+        "advance 600 MW of power capacity at Project Matador"
+      ]
+    },
+    {
+      "project_id": "DC-000062",
+      "provider": "SAVRN",
+      "summary": "Bloom fuel-cell microgrid planned; gas pipeline and air-permit dependencies remain in the cited record.",
+      "event_date": "",
+      "record_title": "Oracle + Bloom Energy + BorderPlex Digital Assets",
+      "source_url": "https://savrn.com/data-center-capital-atlas/new-mexico#:~:text=Oracle%20%2B%20Bloom%20Energy%20%2B%20BorderPlex%20Digital%20Assets",
+      "checked_on": "2026-11-30",
+      "record_sha256": "c1751e470c6ef47330f72c8105878280f2bf82ac483f2ef8e4105aad6f26fa60",
+      "evidence_checks": [
+        "up to 2.45 GW of Bloom Energy fuel cells",
+        "gas pipeline and the fuel cell air-quality permit are still pending"
+      ]
+    },
+    {
+      "project_id": "DC-000104",
+      "provider": "SAVRN",
+      "summary": "Georgia Power is the listed utility partner. Project fuel mix is not specified.",
+      "event_date": "",
+      "record_title": "Project Camellia (Savannah Gateway Industrial Hub)",
+      "source_url": "https://savrn.com/data-center-capital-atlas/georgia#:~:text=Project%20Camellia%20%28Savannah%20Gateway%20Industrial%20Hub%29",
+      "checked_on": "2026-11-30",
+      "record_sha256": "9e496d447a7c3d8ed2f01358593cbd6c581318d962a57a62085dd83e7deafedf",
+      "evidence_checks": [
+        "Georgia Power"
+      ]
+    },
+    {
+      "project_id": "DC-000162",
+      "provider": "SAVRN",
+      "summary": "800 MW of approved gross power across phases; fuel mix and actual delivery are not established by that figure.",
+      "event_date": "",
+      "record_title": "Galaxy Digital + CoreWeave",
+      "source_url": "https://savrn.com/data-center-capital-atlas/texas#:~:text=Galaxy%20Digital%20%2B%20CoreWeave",
+      "checked_on": "2026-11-30",
+      "record_sha256": "02fe247a6835080a600588d23a79481bdf9cf0586c8d743daf79461362e43fda",
+      "evidence_checks": [
+        "full 800 MW of approved gross power",
+        "Phase I 133 MW critical IT",
+        "Phase II 260 MW"
+      ]
+    },
+    {
+      "project_id": "DC-000133",
+      "provider": "SAVRN",
+      "summary": "Proposed nuclear subscription: 125–250 MW from Point Beach; requires PSC approval.",
+      "event_date": "",
+      "record_title": "Oracle + We Energies (WEC Energy Group) + NextEra Energy (Point Beach owner)",
+      "source_url": "https://savrn.com/data-center-capital-atlas/wisconsin#:~:text=On%20Friday%202%20October%202026%20Oracle%20and%20We%20Energies%20announced",
+      "checked_on": "2026-11-30",
+      "record_sha256": "95f5ba30edbb6e6a5d050f3ede3f1582b43f46187f7572241b96fbef5601eb67",
+      "evidence_checks": [
+        "125 to 250 MW",
+        "requires approval by the Public Service Commission of Wisconsin"
+      ]
+    },
+    {
+      "project_id": "DC-000013",
+      "provider": "SAVRN",
+      "summary": "Entergy proposes seven additional gas units plus batteries and transmission. Proposal is not operating supply.",
+      "event_date": "",
+      "record_title": "Entergy Louisiana + Meta (Evest LLC)",
+      "source_url": "https://savrn.com/data-center-capital-atlas/louisiana#:~:text=Entergy%20Louisiana%20%2B%20Meta%20%28Evest%20LLC%29",
+      "checked_on": "2026-11-30",
+      "record_sha256": "64fd0577faf51aaef57261de1032a59008794fcfab494c535c806b326ec8183e",
+      "evidence_checks": [
+        "seven new natural gas combined-cycle units",
+        "three battery storage projects"
+      ]
+    },
+    {
+      "project_id": "DC-000082",
+      "provider": "SAVRN",
+      "summary": "AES is listed for co-located clean energy. Fuel mix and delivered supply are not specified.",
+      "event_date": "",
+      "record_title": "Project Rise 1A and Rise 2A data centers, Vernon",
+      "source_url": "https://savrn.com/data-center-capital-atlas/texas#:~:text=Project%20Rise%201A%20and%20Rise%202A%20data%20centers%2C%20Vernon",
+      "checked_on": "2026-11-30",
+      "record_sha256": "640280c599d353837a8fa31d8b461b407e3eb258adf3f190cbe34812c406bd6f",
+      "evidence_checks": [
+        "AES (co-located clean energy)"
+      ]
+    }
+  ],
+  "issues": [],
+  "collection_mode": "reviewed aggregator records; no upstream website fetching",
+  "eia": {
+    "baseline_period": "2026-08",
+    "period": "2026-10",
+    "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "baseline_url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx",
+    "plants": [
+      {
+        "project_id": "DC-000150",
+        "plant_id": 69799,
+        "plant_name": "Project Matador Gas Plant (PMG)",
+        "state": "TX",
+        "fuel": "NG",
+        "relationship": "Named Matador power project; planned generation, not campus load or a supply guarantee.",
+        "fuel_name": "Natural gas",
+        "units": 157,
+        "stages": {
+          "(T) Regulatory approvals received. Not under construction": 120.0,
+          "(P) Planned for installation, but regulatory approvals not initiated": 11259.3,
+          "(U) Under construction, less than or equal to 50 percent complete": 300.0
+        },
+        "changed_generators": 6,
+        "planned_date_changes": [
+          {
+            "before": "2027-09",
+            "after": "2028-09",
+            "units": 6,
+            "capacity_mw": 1560.0,
+            "generator_ids": [
+              "F1G01",
+              "F1G02",
+              "F1G03",
+              "F2G01",
+              "F2G02",
+              "F2G03"
+            ]
+          }
+        ],
+        "operating_mw": 0
+      },
+      {
+        "project_id": "DC-000150",
+        "plant_id": 69798,
+        "plant_name": "Project Matador Nuclear",
+        "state": "TX",
+        "fuel": "NUC",
+        "relationship": "Named Matador nuclear proposal; not licensed or operating merely because EIA lists it.",
+        "fuel_name": "Nuclear",
+        "units": 4,
+        "stages": {
+          "(P) Planned for installation, but regulatory approvals not initiated": 4468.0
+        },
+        "changed_generators": 0,
+        "planned_date_changes": [],
+        "operating_mw": 0
+      },
+      {
+        "project_id": "DC-000133",
+        "plant_id": 4046,
+        "plant_name": "Point Beach Nuclear Plant",
+        "state": "WI",
+        "fuel": "NUC",
+        "relationship": "Plant named in SAVRN’s proposed Lighthouse subscription; plant capacity is not allocated campus capacity.",
+        "fuel_name": "Nuclear",
+        "units": 2,
+        "stages": {
+          "(OP) Operating": 1286.0
+        },
+        "changed_generators": 0,
+        "planned_date_changes": [],
+        "operating_mw": 1286.0
+      }
+    ]
+  }
+}
